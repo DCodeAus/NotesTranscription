@@ -1,0 +1,12 @@
+bin/
+obj/
+output/
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+# Keep PDFs and generated notes out of git: they are usually personal.
+*.pdf
+*.md
+!README.md
